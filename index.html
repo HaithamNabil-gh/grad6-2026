@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ملخص منهج التكنولوجيا | الصف السادس الابتدائي - الترم الثاني 2024</title>
+  <!-- Font Awesome 6 (أيقونات توضيحية) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: خط عربي أنيق -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: #f0f7ff;
+      color: #1e2a3e;
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .main-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      background: linear-gradient(135deg, #0b3b5f, #1b7f9e);
+      padding: 2rem 1rem;
+      border-radius: 50px 20px 50px 20px;
+      color: white;
+      box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    }
+    .main-header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      font-weight: 800;
+    }
+    .main-header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .badge {
+      background-color: #ffd966;
+      color: #1e4660;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 0.8rem;
+      font-size: 0.9rem;
+    }
+
+    /* تصفيف البطاقات (كل درس) */
+    .lesson-card {
+      background: white;
+      border-radius: 32px;
+      margin-bottom: 2.5rem;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: 1px solid #e2edf2;
+    }
+    .lesson-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+    }
+    .lesson-header {
+      background: #1e5f7a;
+      padding: 1rem 2rem;
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .lesson-header i {
+      font-size: 2rem;
+      background: #ffcf4a;
+      color: #1e4660;
+      padding: 8px;
+      border-radius: 50%;
+    }
+    .lesson-header h2 {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .lesson-content {
+      padding: 1.8rem 2rem;
+    }
+    .points-list {
+      list-style: none;
+      padding-right: 0;
+    }
+    .points-list li {
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 1.05rem;
+    }
+    .points-list li i {
+      color: #1e5f7a;
+      font-size: 1.3rem;
+      margin-top: 0.2rem;
+      min-width: 28px;
+    }
+    .sub-bullet {
+      margin-right: 40px;
+      list-style: circle;
+      color: #2c4e6e;
+      margin-top: 6px;
+    }
+    hr {
+      margin: 1rem 0;
+      border: 1px dashed #cbdde6;
+    }
+    .note-box {
+      background: #eef4fc;
+      border-right: 5px solid #ffaa33;
+      padding: 1rem;
+      border-radius: 20px;
+      margin: 1rem 0;
+    }
+    .grid-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .tool-item {
+      background: #f8fafc;
+      border-radius: 28px;
+      padding: 0.6rem 1.2rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      font-weight: 500;
+    }
+    .tool-item i {
+      margin-left: 8px;
+      color: #0f6b8c;
+    }
+    .final-review {
+      background: #1d3b4c;
+      border-radius: 40px;
+      padding: 2rem;
+      margin-top: 2rem;
+      color: #fef9e6;
+    }
+    .final-review h3 {
+      font-size: 1.8rem;
+      border-bottom: 2px solid #ffcf4a;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+    }
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+    .review-card {
+      background: rgba(255,255,240,0.1);
+      border-radius: 24px;
+      padding: 1.2rem;
+      backdrop-filter: blur(2px);
+    }
+    .review-card i {
+      font-size: 1.8rem;
+      color: #ffcf4a;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #5885a2;
+    }
+    @media (max-width: 650px) {
+      .lesson-header h2 { font-size: 1.3rem; }
+      .lesson-content { padding: 1.2rem; }
+      .points-list li { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="main-header">
+    <h1><i class="fas fa-microchip"></i> تكنولوجيا المعلومات والاتصالات</h1>
+    <p>المراجعة الشاملة لمنهج الصف السادس الابتدائي – الفصل الدراسي الثاني 2024</p>
+    <div class="badge"><i class="fas fa-star"></i> إعداد مستر / هيثم نبيل</div>
+  </div>
+
+  <!-- الدرس الأول : المستكشف النشط (أريام موجوس) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-gamepad"></i>
+      <h2>📘 الدرس الأول: المستكشف النشط – أريام موجوس</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-female"></i> <strong>أريام موجوس</strong> – باحثة في تكنولوجيا التعليم، خبيرة في ألعاب الكمبيوتر، مستكشفة لدى ناشيونال جيوجرافيك.</li>
+        <li><i class="fas fa-brain"></i> تصميم ألعاب تفاعلية لتعليم الأطفال الآثار الأخلاقية للتكنولوجيا (مثل الخصوصية والأمان الرقمي).</li>
+        <li><i class="fas fa-hands-helping"></i> عام 2015 صممت برنامجًا لمساعدة الشباب اللاجئين والمجتمعات المضيفة في كينيا على التعاون بطرق إبداعية.</li>
+        <li><i class="fas fa-drafting-compass"></i> نموذج ورقي أولي للعبة ثم طورته بواسطة <strong>Scratch</strong> (موقع إلكتروني مجاني لتعليم البرمجة للأطفال).</li>
+        <li><i class="fas fa-globe"></i> ألعاب تخدم قضايا اجتماعية: التعليم، الرعاية الصحية، البيئة.</li>
+        <li><i class="fab fa-whatsapp"></i> أنشأت مجموعات عبر <strong>WhatsApp</strong> لتمكين المعلمين من مشاركة مشاريع الطلاب.</li>
+        <li><i class="fas fa-robot"></i> أنشطة تفاعلية حول استجابة روبوتات الذكاء الاصطناعي صوتيًا للأفراد.</li>
+        <li><i class="fas fa-link"></i> استخدمت <strong>تقنية البلوكتشين (Blockchain)</strong> – نظام رقمي يسجل البيانات على عدة أجهزة في نفس الوقت لحمايتها من القرصنة.</li>
+      </ul>
+      <div class="note-box"><i class="fas fa-lightbulb"></i> <strong>تطبيق عملي:</strong> استخدام منصة Scratch لإنشاء ألعاب صغيرة تحل مشكلات واقعية (مثل التوعية الصحية).</div>
+    </div>
+  </div>
+
+  <!-- الدرس الثاني: التقييمات الإلكترونية، الأسهم والسندات (التكنولوجيا المالية) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-chart-line"></i>
+      <h2>📘 التكنولوجيا المالية: التقييمات الإلكترونية & الأسهم والسندات</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-star-half-alt"></i> <strong>تقييمات المستهلكين:</strong> تعتبر قيمة للمنتجات ولكن قد تكون مزيفة أو مبالغ فيها، والتوصيات الشفوية من الأهل والأصدقاء تبقى وسيلة مساعدة.</li>
+        <li><i class="fas fa-chart-simple"></i> <strong>البورصة والأسهم:</strong> سوق لشراء وبيع الحصص (أسهم). السهم يعبر عن جزء من ملكية شركة، والأرباح أو الخسائر تتوقف على أداء الشركة.</li>
+        <li><i class="fas fa-hand-holding-usd"></i> يمكن شراء الأسهم والسندات بسهولة عبر مواقع إلكترونية موثوقة، مما يمنح الأشخاص سلطة أكبر في إدارة قراراتهم المالية.</li>
+        <li><i class="fas fa-exclamation-triangle"></i> <strong>مخاطر:</strong> المنشورات السلبية والإشاعات عبر الإنترنت تؤثر على أعمال الشركة، والشركات قد تخسر بسبب المنافسة.</li>
+        <li><i class="fas fa-leaf"></i> بعض المستثمرين يفضلون شراء أسهم الشركات الخضراء التي تحافظ على البيئة.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- الدرس الثالث : المصادر التعليمية الإلكترونية و التواصل الرسمي -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-university"></i>
+      <h2>📘 المنظمات التعليمية & التواصل الرقمي المهذب</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-database"></i> منظمات الدعم التعليمي (ربحية / غير ربحية) توفر مصادر رقمية هائلة: <strong>مكتبة الإسكندرية – بنك المعرفة المصري – المتاحف الافتراضية – المكتبات عبر الإنترنت</strong>.</li>
+        <li><i class="fas fa-envelope"></i> <strong>التواصل مع مقدمي الخدمات التعليمية</strong> عبر البريد الإلكتروني أو نوافذ الدردشة.</li>
+        <li><i class="fas fa-check-circle"></i> نصائح للبريد الرسمي: اجعل رسالتك رسمية، واضحة، ودقيقة.</li>
+        <li><i class="fas fa-comment-dots"></i> <strong>نوافذ الدردشة:</strong> غالبًا تستخدم روبوتات محادثة (Chatbots) تعمل بالذكاء الاصطناعي – يجب التعامل باحترام، مع العلم أنها برامج وليس أفرادًا حقيقيين.</li>
+        <li><i class="fas fa-tree"></i> مثال لطلب مهذب: السؤال عن الحدائق العامة الوطنية ومحمية رأس محمد.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- الدرس الرابع: أدوات الحوسبة السحابية ومؤتمرات الفيديو (Google Meet) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-cloud-upload-alt"></i>
+      <h2>📘 الحوسبة السحابية & مؤتمرات الفيديو (Google Meet)</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-video"></i> أدوات التواصل الفوري: مؤتمرات الفيديو، غرف الدردشة الفورية، العروض التلفزيونية المباشرة.</li>
+        <li><i class="fab fa-google"></i> <strong>كيفية استخدام Google Meet:</strong> اضغط على "اجتماع جديد" ← "بدء اجتماع فوراً" أو تحديد وقت لاحق، ثم نسخ الرابط ومشاركته مع المشاركين.</li>
+        <li><i class="fas fa-door-open"></i> الانضمام: نسخ الرابط ولصقه في المتصفح، أو إدخال الرمز في الحقل ثم النقر Join.</li>
+        <li><i class="fas fa-microphone"></i> <strong>إعدادات الصوت والفيديو:</strong> الضغط على أيقونة الميكروفون لتشغيل الصوت، وأيقونة الكاميرا لتشغيل الفيديو (إيقاف بالضغط مرة أخرى).</li>
+        <li><i class="fas fa-check-double"></i> <strong>آداب مؤتمر الفيديو:</strong> التحقق من اتصال الإنترنت، ارتداء ملابس مناسبة، ابتسامة وسلوك راقٍ، كتم الميكروفون عند عدم التحدث، النظر للكاميرا، إرسال بريد إلكتروني للمتابعة بعد الاجتماع مع الملخص أو رابط التسجيل.</li>
+      </ul>
+      <div class="grid-tools">
+        <span class="tool-item"><i class="fas fa-wifi"></i> اتصال مستقر</span>
+        <span class="tool-item"><i class="fas fa-user-tie"></i> مظهر لائق</span>
+        <span class="tool-item"><i class="fas fa-list"></i> تلخيص الاجتماع</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- الدرس الخامس: البرمجة والمشكلات الرقمية (HTML , JavaScript , حل المشكلات) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-code"></i>
+      <h2>📘 البرمجة والمشكلات الرقمية وكيفية حلها</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fab fa-html5"></i> <strong>HTML (لغة ترميز النص التشعبي):</strong> تُستخدم لإنشاء صفحات ويب <strong>ساكنة</strong> (محتوى ثابت لا يتغير).</li>
+        <li><i class="fab fa-js"></i> <strong>JavaScript:</strong> لغة برمجة تجعل صفحات الويب <strong>ديناميكية</strong> (محتوى يتفاعل مع المستخدم).</li>
+        <li><i class="fas fa-file-excel"></i> <strong>المشكلات الرقمية وحلولها:</strong></li>
+      </ul>
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0;">
+        <div style="background:#eef2fa; border-radius: 20px; padding: 1rem; flex:1; min-width:200px;"><i class="fas fa-file"></i> <strong>ملف تالف</strong><br>✓ إعادة تحميل الملف<br>✓ فتح ببرنامج آخر<br>✓ تحديث البرنامج</div>
+        <div style="background:#eef2fa; border-radius: 20px; padding: 1rem; flex:1;"><i class="fas fa-battery-full"></i> <strong>جهاز لا يُشحن</strong><br>✓ فحص كابل الشاحن<br>✓ تنظيف منفذ الشحن<br>✓ التأكد من المقبس الكهربائي</div>
+        <div style="background:#eef2fa; border-radius: 20px; padding: 1rem; flex:1;"><i class="fas fa-key"></i> <strong>نسيان كلمة المرور</strong><br>✓ استخدام "نسيت كلمة المرور"<br>✓ تطبيق إدارة كلمات المرور</div>
+        <div style="background:#eef2fa; border-radius: 20px; padding: 1rem; flex:1;"><i class="fas fa-trash-alt"></i> <strong>حذف ملف بالخطأ</strong><br>✓ تفعيل "سلة المحذوفات"<br>✓ نسخ احتياطي دوري على سحابة أو قرص خارجي</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- الدرس السادس: استخدام أدوات تحرير الصور (GIMP) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-paintbrush"></i>
+      <h2>📘 تحرير الصور – GIMP & فوتوشوب</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-image"></i> <strong>برامج تحرير الصور الشهيرة:</strong> Adobe Photoshop (مدفوع) – <strong>GIMP</strong> (مجاني مفتوح المصدر، يعمل على أنظمة متعددة).</li>
+        <li><i class="fas fa-magic"></i> <strong>تحسين الصور:</strong> تصحيح العيون الحمراء، توحيد لون البشرة، تغيير الخلفيات (مثال: جعل السماء صافية بدلاً من يوم غائم).</li>
+        <li><i class="fas fa-object-group"></i> <strong>دمج الصور:</strong> جمع صورتين معًا لتكوين صورة واحدة مفيدة للعروض أو الأفكار غير الموجودة.</li>
+        <li><i class="fas fa-filter"></i> <strong>المؤثرات الخاصة (الفلتر):</strong> جعل الصورة قديمة، تأثير الحركة الضبابية، ألوان درامية.</li>
+        <li><i class="fas fa-tachometer-alt"></i> <strong>مميزات GIMP:</strong> خفيف على القرص، واجهة قابلة للتخصيص، مجاني، يدعم تحويل الصور إلى صيغ مختلفة (PDF, JPEG, PNG...).</li>
+      </ul>
+      <div class="note-box"><i class="fas fa-laptop-code"></i> تتيح بعض المواقع استخدام GIMP مباشرة عبر الإنترنت بدون تحميل.</div>
+    </div>
+  </div>
+
+  <!-- الدرس السابع : المستكشف النشط سونيكا ماناندهار (تكنولوجيا مالية خضراء) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fas fa-charging-station"></i>
+      <h2>📘 المستكشف النشط – سونيكا ماناندهار (النيبال)</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-graduation-cap"></i> رائدة أعمال في مجال <strong>التكنولوجيا المالية</strong>، درست في جامعة سينغوالريتي (تابعة لناسا) تخصص الهندسة والروبوتات والذكاء الاصطناعي.</li>
+        <li><i class="fas fa-bus"></i> استخدمت <strong>الحافلات الكهربائية الصغيرة</strong> لتقليل انبعاثات الكربون في النيبال، معظم السائقين من النساء.</li>
+        <li><i class="fas fa-hand-holding-heart"></i> شاركت في تأسيس شركة <strong>“آلوي” (Aaloi)</strong> للتكنولوجيا المالية، تساعد سائقات الحافلات في الحصول على قروض منخفضة الفائدة لشراء حافلات كهربائية وبطاريات ليثيوم أيون.</li>
+        <li><i class="fas fa-mobile-alt"></i> تتم المعاملات المالية عن طريق <strong>الرسائل النصية SMS</strong> دون الحاجة للإنترنت، ويتم السداد شهرياً من الأرباح.</li>
+        <li><i class="fas fa-qrcode"></i> الركاب يخططون للرحلات عبر الموقع الإلكتروني، ويدفعون باستخدام <strong>الرموز الرقمية</strong> أو محافظ الهاتف المحمول (تطبيق لتخزين الأموال ودفع الفواتير).</li>
+        <li><i class="fas fa-car"></i> مصر أطلقت أول سيارة كهربائية محلية الصنع (2023) بسرعة 60 كم/ساعة وبطارية ليثيوم أيون، ضمن استراتيجية الاقتصاد الأخضر.</li>
+        <li><i class="fab fa-twitter"></i> تستخدم سونيكا منصة X (تويتر سابقًا) وإنستجرام لنشر الوعي بأعمال خضراء صغيرة.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- الدرس الثامن: أنظمة التشغيل والبرمجيات -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fab fa-windows"></i>
+      <h2>📘 أنظمة التشغيل (OS) وإدارة البرامج</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-tasks"></i> <strong>نظام التشغيل (Operating System):</strong> أهم برنامج على الكمبيوتر، يدير ويتحكم في وظائف الجهاز، ويسمح بالتواصل بين المستخدم والأجهزة والبرامج.</li>
+        <li><i class="fab fa-windows"></i> <strong>Windows:</strong> الأكثر استخدامًا في المدارس والمؤسسات – يُحمل مسبقًا على معظم الأجهزة.</li>
+        <li><i class="fab fa-apple"></i> <strong>macOS:</strong> خاص بأجهزة Mac، مكلف نسبياً. الهواتف الذكية تستخدم <strong>Android & iOS</strong>.</li>
+        <li><i class="fas fa-sliders-h"></i> <strong>تغيير إعدادات النظام:</strong> في Windows عبر "لوحة التحكم" (Control Panel)، في macOS عبر "تفضيلات النظام"، وفي iOS عبر "مركز التحكم".</li>
+        <li><i class="fas fa-print"></i> <strong>إضافة طابعة:</strong> من لوحة التحكم ← الأجهزة والصوت ← إضافة جهاز، والجهاز يبحث عن الطابعة تلقائيًا.</li>
+        <li><i class="fas fa-download"></i> تنزيل البرامج: يتم تلقائيًا عند توصيل أجهزة (مثل الطابعة). <strong>إزالة البرامج:</strong> من لوحة التحكم ← البرامج والسمات ← إلغاء التثبيت.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- الدرس التاسع: خدمات المراسلة (واتساب) -->
+  <div class="lesson-card">
+    <div class="lesson-header">
+      <i class="fab fa-whatsapp"></i>
+      <h2>📘 خدمات المراسلة الفورية (WhatsApp)</h2>
+    </div>
+    <div class="lesson-content">
+      <ul class="points-list">
+        <li><i class="fas fa-comment"></i> <strong>خدمات المراسلة مثل واتساب:</strong> تبادل الأفكار والصور والرسائل الصوتية والفيديو مع فرد أو مجموعة.</li>
+        <li><i class="fas fa-wifi"></i> <strong>المزايا مقارنة بالرسائل النصية التقليدية:</strong> مجانية وتعتمد على الإنترنت، مراسلة عالمية دون تكاليف إضافية.</li>
+        <li><i class="fas fa-lock"></i> <strong>تشفير كامل (End-to-End):</strong> لا يمكن لأحد قراءة الرسائل سوى المرسل والمستلم.</li>
+        <li><i class="fas fa-mobile-android"></i> <strong>تعمل على أي جهاز أندرويد أو أبل</strong> بدون قيود.</li>
+      </ul>
+      <div class="note-box"><i class="fas fa-shield-alt"></i> ملاحظة: يجب الحذر عند مشاركة المعلومات الشخصية عبر أي تطبيق مراسلة.</div>
+    </div>
+  </div>
+
+  <!-- المراجعة النهائية الشاملة (نقاط مختصرة تغطي كل المحاور) -->
+  <div class="final-review">
+    <h3><i class="fas fa-check-circle"></i> المراجعة النهائية – رؤية سريعة للمنهج</h3>
+    <div class="review-grid">
+      <div class="review-card">
+        <i class="fas fa-robot"></i>
+        <h4>📌 الذكاء الاصطناعي والبلوكتشين</h4>
+        <p>روبوتات المحادثة، blockchain لحماية البيانات، أخلاقيات التكنولوجيا في الألعاب.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-chart-line"></i>
+        <h4>📌 الاستثمار الرقمي</h4>
+        <p>الأسهم والسندات، التقييمات الإلكترونية، الاستثمار الأخضر.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-chalkboard-user"></i>
+        <h4>📌 التعليم الإلكتروني</h4>
+        <p>بنك المعرفة، مكتبة الإسكندرية، البريد الرسمي، آداب الدردشة.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-video"></i>
+        <h4>📌 مؤتمرات الفيديو</h4>
+        <p>Google Meet، إنشاء اجتماع، كتم الميكروفون، آداب السلوك الرقمي.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-code"></i>
+        <h4>📌 البرمجة وحل المشكلات</h4>
+        <p>HTML (ساكن) - JavaScript (ديناميكي) – حل مشكلات الملفات التالفة، نسيان كلمة المرور، الشحن، الحذف العرضي.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-palette"></i>
+        <h4>📌 تحرير الصور</h4>
+        <p>GIMP مفتوح المصدر، تحسين/دمج/فلاتر، تغيير الخلفيات، دعم صيغ متعددة.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-leaf"></i>
+        <h4>📌 التكنولوجيا الخضراء</h4>
+        <p>سونيكا ماناندهار، حافلات كهربائية، قروض رقمية للمرأة، السيارات الكهربائية المصرية.</p>
+      </div>
+      <div class="review-card">
+        <i class="fas fa-desktop"></i>
+        <h4>📌 أنظمة التشغيل</h4>
+        <p>Windows, macOS, Android, iOS؛ لوحة التحكم، إضافة/إزالة البرامج، إعدادات الطابعة.</p>
+      </div>
+      <div class="review-card">
+        <i class="fab fa-whatsapp"></i>
+        <h4>📌 المراسلة الآمنة</h4>
+        <p>واتساب: مجاني، تشفير، إرسال وسائط متعددة، عالمي وبدون حدود.</p>
+      </div>
+    </div>
+    <hr style="background:#ffcf4a; margin: 1.5rem 0;">
+    <div style="text-align: center; font-size:1.1rem;"><i class="fas fa-lightbulb"></i> نصيحة ذهبية: كلما واجهت مشكلة رقمية، ابدأ بفحص الاتصال أو التحديثات أو عمل نسخ احتياطي آمن لملفاتك. التكنولوجيا أداة إبداعية إذا أُحسن استخدامها!</div>
+  </div>
+
+  <div class="footer">
+    <i class="fas fa-graduation-cap"></i> إعداد وتلخيص: مستر هيثم نبيل - مادة تكنولوجيا المعلومات | الصف السادس الابتدائي - الفصل الدراسي الثاني 2024 <br>
+    آداب الاستخدام الرقمي وحل المشكلات أساسيات النجاح في العصر الرقمي.
+  </div>
+</div>
+</body>
+</html>
